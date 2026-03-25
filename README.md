@@ -1,11 +1,7 @@
-# Ariel Diego
-
-**Software Engineer**
-
-I build reliable, maintainable software with a focus on backend systems and clean integrations.  
-Most of my work revolves around Java-based services, React frontends, and SQL-driven data models.
-
-I value clear architecture, predictable behavior, and code that’s easy to reason about long after it’s written.
+# Hi! I'm Ariel Diego 👋
+I enjoy building scalable backend services and intuitive frontends, with a focus on clean code and workflow optimization.
+> [!TIP]
+> 🍵 Take this coffee as you skim through. Careful—it is hot.
 
 ## Tech Stack
 
@@ -21,19 +17,18 @@ I value clear architecture, predictable behavior, and code that’s easy to reas
 **Databases**  
 [![My Skill|250](https://skillicons.dev/icons?i=mysql,postgresql,mongo,firebase,supabase)](https://skillicons.dev)
 
+
 **Other Tools**  
 [![My Skill|250](https://skillicons.dev/icons?i=git,gitlab,ps,ai,obsidian)](https://skillicons.dev)
 
 ## GitHub Stats
 
-[![Ariel Diego's GitHub stats](https://github-readme-stats.vercel.app/api?username=arieldiego73&show_icons=true&hide_title=true&theme=moltack)](https://github.com/arieldiego73/arieldiego73)
-[![Ariel Diego's Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=arieldiego73&layout=compact&theme=moltack)](https://github.com/arieldiego73/arieldiego73)
+[![Ariel Diego's GitHub stats](https://github-readme-stats.vercel.app/api?username=arieldiego73&show_icons=true&hide_title=true&theme=tokyonight)](https://github.com/arieldiego73/arieldiego73)
+[![Ariel Diego's Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=arieldiego73&layout=compact&theme=tokyonight)](https://github.com/arieldiego73/arieldiego73)
 
-## Principles
-
-- Prefer simple, boring solutions that scale
-- Optimize only when there is evidence
-- Write code for teams, not just for today
-- Treat production systems with respect
-
-_Always learning. Always improving._
+## Let’s Connect
+- 💼 [LinkedIn](https://linkedin.com/in/ariel-diego)
+- 📧 arieldiego.dev@gmail.com
+- 📘 [Facebook](https://www.facebook.com/ariel.diego.7/)
+- 📷 [Instagram](https://www.instagram.com/ari.eru_chan)
+- 🌐 Portfolio (in development)
